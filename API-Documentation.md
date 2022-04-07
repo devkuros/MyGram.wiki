@@ -23,17 +23,12 @@ this section for explain API Go Postgres
 ## User - User Register
 This endpoint for register user, first hit API
 ### Endpoint Login User
-<table>
-  <tr>
-    <th>Command</th>
-    <th>Method</th>
-    <th>Routes</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td>User Register</td>
-    <td>POST</td>
-    <td>/api/users/register</td>
-    <td>this endpoint for register user</td>
-  </tr>
-</table>
+
+| Command | Method | Routes | Description |
+| :-----: | :----: | :----: | :---------: |
+|User Register| POST | `/api/users/register` | this endpoint for user register |
+
+### Authorization
+this endpoint no auth
+### Request
+
