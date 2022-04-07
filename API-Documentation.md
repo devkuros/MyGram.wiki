@@ -124,7 +124,7 @@ none
 ## Photo - Upload Photo
 This endpoint for photo upload
 
-### Endpoint Update User
+### Endpoint Upload Photo
 | Command | Method | Routes | Description |
 | :-----: | :----: | :----: | :---------: |
 |Upload Photo| POST | `/api/photos` | this endpoint for upload photo |
@@ -147,8 +147,41 @@ this endpoint using bearer auth, token will get if you login with endpoint `Logi
 	"caption": "Upload",
 	"created_at": "2022-04-07T08:42:34.3307046+07:00",
 	"id": 1,
-	"photo_url": "https://www.facebook.com/pictures/test",
+	"photo_url": "https://www.facebook.com/pictures/test.jpg",
 	"tittle": "Test Photo",
+	"user_id": 1
+}
+```
+
+## Photo - Get Photo
+This endpoint for get Photo
+
+### Endpoint Get Photo
+| Command | Method | Routes | Description |
+| :-----: | :----: | :----: | :---------: |
+|Get Photo| POST | `/api/photos` | this endpoint for get data from table photos |
+
+### Authorization
+this endpoint using bearer auth, token will get if you login with endpoint `Login User`
+
+### Request
+```
+none
+```
+
+### Response
+```json
+{
+	"caption": "Upload",
+	"created_at": "2022-04-06T08:19:36.502168+07:00",
+	"id": 1,
+	"photo_url": "https://www.facebook.com/pictures/test.jpg",
+	"tittle": "Test Photo",
+	"updated_at": "2022-04-06T08:19:36.502168+07:00",
+	"user": {
+		"username": "user",
+		"email": "email@email.com"
+	},
 	"user_id": 1
 }
 ```
