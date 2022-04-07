@@ -31,4 +31,22 @@ This endpoint for register user, first hit API
 ### Authorization
 this endpoint no auth
 ### Request
+```json
+{
+	"email": "string",
+	"username": "string",
+	"age": "integer",
+	"password": "string"
+}
+```
+### Response
+```json
+{
+	"email": "email@emai.com",
+	"username": "user",
+	"age": 8,
+	"password": "password"
+}
+```
+## User - User Login
 
