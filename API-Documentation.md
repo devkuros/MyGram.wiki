@@ -21,7 +21,7 @@ this section for explain API Go Postgres
    - Update Social Media
    - Delete Social Media
 ## User - User Register
-This endpoint for login user, first hit API, each endpoint must be use Token for authorization
+This endpoint for register user, first hit API
 ### Endpoint Login User
 <table>
   <tr>
@@ -34,6 +34,6 @@ This endpoint for login user, first hit API, each endpoint must be use Token for
     <td>User Register</td>
     <td>POST</td>
     <td>/api/users/register</td>
-    <td>50</td>
+    <td>this endpoint for register user</td>
   </tr>
 </table>
