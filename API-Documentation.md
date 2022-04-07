@@ -53,7 +53,7 @@ This endpoint for login user, first hit API, each endpoint must be use Token for
 ### Endpoint Login User
 | Command | Method | Routes | Description |
 | :-----: | :----: | :----: | :---------: |
-|User Register| POST | `/api/users/login` | this endpoint for get token and use each endpoint |
+|User Login| POST | `/api/users/login` | this endpoint for get token and use each endpoint |
 
 ### Authorization
 this endpoint no auth because for get token.
@@ -68,5 +68,87 @@ this endpoint no auth because for get token.
 ```json
 {
 	"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVsCJ9.eyJlbWFpbCI6ImVtcGF0QGVtYWlsLmNvbSIsImlkIjo1fQ.VCD4Qkpez40hsuR-rYbJrwRN2eMQDg5FHvv8W_uJbrY"
+}
+```
+## User - User Update
+This endpoint update detail user login use Token, will response data user email, id, age and username
+### Endpoint Update User
+| Command | Method | Routes | Description |
+| :-----: | :----: | :----: | :---------: |
+|User Update| PUT | `/api/users/:userId` | this endpoint for update user |
+
+### Authorization
+this endpoint using bearer auth, token will get if you login with endpoint `Login User`
+
+### Request
+```json
+{
+	"email": "email_update@email.com",
+	"username": "userupdate",
+        "age": 9
+}
+```
+
+### Response
+```json
+{
+	"age": 9,
+	"email": "email_update@email.com",
+	"id": 1,
+	"update_at": "2022-04-05T11:49:05.608785+07:00",
+	"username": "userupdate"
+}
+```
+## User - User Delete
+This endpoint for delete user, this delete is softdelete
+### Endpoint Delete User
+| Command | Method | Routes | Description |
+| :-----: | :----: | :----: | :---------: |
+|User Delete| DELETE | `/api/users/:userId` | this endpoint for delete data user from table users |
+
+### Authorization
+this endpoint using bearer auth, token will get if you login with endpoint `Login User`
+
+### Request
+```
+none
+```
+
+### Response
+```json
+{
+	"message": "your account has been successfully deleted"
+}
+```
+
+## Photo - Upload Photo
+This endpoint for photo upload
+
+### Endpoint Update User
+| Command | Method | Routes | Description |
+| :-----: | :----: | :----: | :---------: |
+|Upload Photo| POST | `/api/photos` | this endpoint for upload photo |
+
+### Authorization
+this endpoint using bearer auth, token will get if you login with endpoint `Login User`
+
+### Request
+```json
+{
+	"tittle": "Test Photo",
+	"caption": "Upload",
+	"photo_url": "https://www.facebook.com/pictures/test"
+}
+```
+
+### Response
+```json
+{
+	"caption": "Upload",
+	"created_at": "2022-04-07T08:42:34.3307046+07:00",
+	"id": 1,
+	"photo_url": "https://www.facebook.com/pictures/test",
+	"tittle": "Test Photo",
+	"user_id": 1
 }
 ```
