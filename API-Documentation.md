@@ -7,6 +7,16 @@ this section for explain API Go Postgres
    - Delete User
 2. Photo
    - Upload Photo
-   - Get All Photo
+   - Get Photo
    - Update Photo
    - Delete Photo
+3. Comment
+   - Insert Comment
+   - Get Comment
+   - Update Comment
+   - Delete Comment
+4. Social Media
+   - Insert Social Media
+   - Get Social Media
+   - Update Social Media
+   - Delete Social Media
