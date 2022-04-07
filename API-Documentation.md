@@ -22,7 +22,7 @@ this section for explain API Go Postgres
    - Delete Social Media
 ## User - User Register
 This endpoint for register user, first hit API
-### Endpoint Login User
+### Endpoint Register User
 
 | Command | Method | Routes | Description |
 | :-----: | :----: | :----: | :---------: |
@@ -33,10 +33,10 @@ this endpoint no auth
 ### Request
 ```json
 {
-	"email": "string",
-	"username": "string",
-	"age": "integer",
-	"password": "string"
+	"email": "email@emai.com",
+	"username": "user",
+	"age": 8,
+	"password": "password"
 }
 ```
 ### Response
@@ -49,4 +49,24 @@ this endpoint no auth
 }
 ```
 ## User - User Login
+This endpoint for login user, first hit API, each endpoint must be use Token for authorization
+### Endpoint Login User
+| Command | Method | Routes | Description |
+| :-----: | :----: | :----: | :---------: |
+|User Register| POST | `/api/users/login` | this endpoint for get token and use each endpoint |
 
+### Authorization
+this endpoint no auth because for get token.
+### Request
+```json
+{
+	"email": "email@email.com",
+	"password": "password"
+}
+```
+### Response
+```json
+{
+	"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVsCJ9.eyJlbWFpbCI6ImVtcGF0QGVtYWlsLmNvbSIsImlkIjo1fQ.VCD4Qkpez40hsuR-rYbJrwRN2eMQDg5FHvv8W_uJbrY"
+}
+```
